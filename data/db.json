@@ -1,0 +1,46 @@
+
+
+{
+    "products":[
+  {
+    "id": 1,
+    "title": "laptop",
+    "price": 60000,
+    "description": "gameing",
+    "category": "lenevo",
+    "image": "http://example.com"
+  },
+  {
+    "id": 2,
+    "title": "watch",
+    "price": 50000,
+    "description": "timer",
+    "category": "titan",
+    "image": "http://example.com"
+  },
+  {
+    "id": 3,
+    "title": "mobile",
+    "price": 30000,
+    "description": "iphone",
+    "category": "style",
+    "image": "http://example.com"
+  },
+  {
+    "id": 4,
+    "title": "light",
+    "price": 500,
+    "description": "philips",
+    "category": "brights",
+    "image": "http://example.com"
+  },
+  {
+    "id": "5",
+    "title": "smartglass",
+    "price": 50000,
+    "description": "Meta",
+    "category": "spec",
+    "image": "http://example.com"
+  }
+]
+}
